@@ -1,6 +1,6 @@
 cask "dusontab" do
-  version "1.8.0"
-  sha256 "8df6b460b756608499c5799b251c988770ad5afcc37ef23e9c30d5bf7f95f70d"
+  version "1.8.1"
+  sha256 "7bc9f23fd0b8dfcba3cec2bddb4492d0e038c9ae5be1d5d858b1aa8b51aaa52a"
 
   url "https://www.dusondream.com/downloads/dusontab/DusonTab-#{version}.dmg"
   name "DusonTab"
